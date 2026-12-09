@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software release."
+type: software
+title: "Analysis code for a confounder-aware MYC-associated hypomethylation signature in TCGA breast, liver and colorectal tumours"
+version: "2.0.0"
+license: MIT
+repository-code: "https://github.com/mohammedhalsaedi/MYC-epigenomic-pan-cancer-signature"
+authors:
+  - family-names: Alsaedi
+    given-names: "Mohammed A H"
+    affiliation: "Biosciences Institute, Newcastle University Centre for Cancer, Newcastle University, Newcastle upon Tyne, United Kingdom"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # add your ORCID, then remove the leading '#'
+abstract: >-
+  R code (with Python figure scripts) for a two-stage analysis of matched RNA-seq and Illumina 450K methylation
+  data from TCGA breast (BRCA), liver (LIHC) and colorectal (COAD) tumours. Stage 1
+  is the discovery screen that gave a fifteen-gene MYC-associated hypomethylation
+  signature. Stage 2 repeats the screen under 14 specifications that add
+  normalisation, proliferation, tumour-purity, probe-QC, DMR effect-size and
+  copy-number controls, and characterises the two genes shared by all three
+  cancers, PVT1 and VPS9D1-AS1, with copy-number, methylation-expression coupling,
+  survival, tumour-normal and DepMap analyses.
+keywords:
+  - MYC
+  - DNA methylation
+  - differentially methylated regions
+  - DMRcate
+  - copy number
+  - long non-coding RNA
+  - PVT1
+  - VPS9D1-AS1
+  - TCGA
+  - DepMap
+  - R
+  - Bioconductor
